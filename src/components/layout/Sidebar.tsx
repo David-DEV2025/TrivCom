@@ -4,7 +4,8 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import {
   LayoutDashboard, Users, Table2, FileText,
-  Wrench, BarChart3, ChevronRight, Truck, Settings
+  Wrench, BarChart3, ChevronRight, Truck, Settings,
+  Building2, DollarSign, Mail, Receipt
 } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
@@ -16,7 +17,20 @@ const NAV_ITEMS = [
     ],
   },
   {
-    group: 'COMERCIAL',
+    group: 'TRIVANO',
+    items: [
+      { href: '/trivano', label: 'Perfil TRIVANO', icon: Building2 },
+      { href: '/trivano/contratantes', label: 'Contratantes', icon: Users },
+      { href: '/trivano/contratos', label: 'Contratos', icon: FileText },
+      { href: '/trivano/postos', label: 'Postos (CRM)', icon: Truck },
+      { href: '/trivano/comissoes', label: 'Comissões', icon: DollarSign },
+      { href: '/trivano/despesas', label: 'Despesas', icon: Receipt },
+      { href: '/trivano/mala-direta', label: 'Mala Direta', icon: Mail },
+      { href: '/trivano/faturamento', label: 'Faturamento', icon: Receipt },
+    ],
+  },
+  {
+    group: 'PERENYI / COMERCIAL',
     items: [
       { href: '/clientes', label: 'Clientes', icon: Users },
       { href: '/tpu', label: 'Tabelas de Preço', icon: Table2 },
